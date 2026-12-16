@@ -1,0 +1,647 @@
+{
+  "site": {
+    "brandName": "Vimal Rai Verma",
+    "title": "Vimal Rai Verma — Independent Financial Advisor, Keynote Speaker & Author",
+    "description": "Official website of Vimal Rai Verma — Independent Financial Advisor with nearly 25 years of experience, Keynote Speaker, Author of 365+1 Gems of Great Financial Life, and Creator of Heartfelt Concepts.",
+    "headerCta": "Book Speaking",
+    "footerSummary": "Independent Financial Advisor with nearly 25 years of experience, Keynote Speaker, Author of 365+1 Gems of Great Financial Life, and Creator of Heartfelt Concepts.",
+    "email": "office@vimalraiverma.com",
+    "copyright": "© 2026 Vimal Rai Verma. All rights reserved.",
+    "location": "vimalraiverma.com · New Delhi / NCR, India",
+    "navItems": [
+      { "id": "home", "label": "Home", "href": "/" },
+      { "id": "about", "label": "About Us", "href": "/about" },
+      { "id": "business", "label": "Business", "href": "/business" },
+      { "id": "books", "label": "Books", "href": "/books" },
+      { "id": "blogs", "label": "Blogs", "href": "/blogs" }
+    ],
+    "socials": {
+      "instagram": {
+        "handle": "@heartfelt_concepts",
+        "label": "Instagram · @heartfelt_concepts",
+        "url": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
+      },
+      "youtube": {
+        "handle": "@HeartfeltConcepts",
+        "label": "YouTube · @HeartfeltConcepts",
+        "url": "https://youtube.com/@heartfeltconcepts?si=PSsEw9gZlNX9Xokd"
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "headline": "Clarity in Finance. Purpose in Life.",
+      "bioPrefix": "Vimal Rai Verma is an Independent Financial Advisor, Keynote Speaker, and Author with nearly 25 years of experience helping families and leaders replace financial complexity with calm, everyday discipline. As the creator of ",
+      "bioEmphasis": "Heartfelt Concepts",
+      "bioSuffix": ", he champions unbiased financial awareness and purposeful living over product hype.",
+      "primaryCta": "Book a Keynote",
+      "secondaryCta": "Explore His Book",
+      "portrait": {
+        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
+        "fallbackSrc": "/images/Vimal Sir (1).png",
+        "alt": "Portrait of Vimal Rai Verma seated in his study library",
+        "objectPosition": "50% 15%"
+      }
+    },
+    "milestonesGallery": {
+      "milestones": [
+        { "value": "25+ Years", "label": "Financial Advisory" },
+        { "value": "366 Gems", "label": "Daily Wisdom" },
+        { "value": "10,000+", "label": "Lives Guided" },
+        { "value": "2 Books", "label": "1 Published, 1 Upcoming" }
+      ],
+      "photos": [
+        {
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "alt": "Vimal Rai Verma delivering a keynote address on an auditorium stage",
+          "caption": "Keynote Address on Financial Clarity",
+          "objectPosition": "50% 15%"
+        },
+        {
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "alt": "Vimal Rai Verma leading an interactive corporate financial wellness roundtable",
+          "caption": "Corporate Financial Wellness Roundtable",
+          "objectPosition": "50% 25%"
+        },
+        {
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+          "alt": "Hardcover financial wisdom book alongside handwritten manuscript notes and reading glasses",
+          "caption": "365+1 Gems of Great Financial Life"
+        },
+        {
+          "src": "/images/Vimal Sir.png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "alt": "Vimal Rai Verma speaking with leaders at an executive financial awareness seminar",
+          "caption": "Fireside Dialogue on Long-Term Stewardship",
+          "objectPosition": "50% 15%"
+        }
+      ]
+    },
+    "philosophyQuote": {
+      "quote": "“Financial freedom is not achieved through luck alone; it is built through knowledge, discipline and the right choices, one gem at a time.”",
+      "author": "Vimal Rai Verma"
+    },
+    "corePillars": {
+      "heading": "Advisory, Books & Reflections",
+      "subtitle": "Practical financial education, written wisdom, and grounded guidance built across nearly 25 years of listening to families and leaders.",
+      "pillars": [
+        {
+          "title": "Business & Advisory",
+          "description": "Unbiased keynote talks, corporate financial wellness workshops, and independent counsel designed to replace product confusion with informed decisions.",
+          "ctaLabel": "Explore Business & Speaking",
+          "href": "/business",
+          "image": {
+            "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+            "fallbackSrc": "/images/Vimal Sir.png",
+            "alt": "Corporate financial education and executive boardroom workshop led by Vimal Rai Verma",
+            "objectPosition": "50% 25%"
+          }
+        },
+        {
+          "title": "Published & Forthcoming Books",
+          "description": "Discover 365+1 Gems of Great Financial Life—366 one-page insights for everyday wealth wisdom—alongside a preview of his upcoming second volume.",
+          "ctaLabel": "View Books",
+          "href": "/books",
+          "image": {
+            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+            "alt": "Published wisdom book, handwritten notes, and study desk of Vimal Rai Verma"
+          }
+        },
+        {
+          "title": "Insights & Blogs",
+          "description": "Clear, everyday reflections on sound financial habits, emotional steadiness, and lessons gathered as a lifelong student of life.",
+          "ctaLabel": "Read Latest Essays",
+          "href": "/blogs",
+          "image": {
+            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).png",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+            "alt": "Vimal Rai Verma writing daily reflections in his notebook over tea",
+            "objectPosition": "50% 20%"
+          }
+        }
+      ]
+    },
+    "videoSocialHighlights": {
+      "heading": "Heartfelt Concepts — Video & Social Reflections",
+      "subtitle": "Everyday life lessons and practical financial reflections shared by Vimal Rai Verma on YouTube (@HeartfeltConcepts) and Instagram (@heartfelt_concepts).",
+      "videos": [
+        {
+          "title": "Mindfulness — An Important Concept for Everyday Life and Success",
+          "meta": "11:15 · 1.2K views · YouTube · @HeartfeltConcepts",
+          "href": "https://www.youtube.com/watch?v=ZgugVCE6Cv0",
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "objectPosition": "50% 20%"
+        },
+        {
+          "title": "7 Golden Rules to Achieve Any Milestone!",
+          "meta": "5:51 · YouTube · @HeartfeltConcepts",
+          "href": "https://www.youtube.com/watch?v=k3vwwX4bEAY",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "objectPosition": "50% 15%"
+        },
+        {
+          "title": "Does Your Money Work Harder Than You?",
+          "meta": "2:07 · YouTube · @HeartfeltConcepts",
+          "href": "https://www.youtube.com/watch?v=RPNcIJWVPQI",
+          "src": "/images/Vimal Sir.png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
+          "objectPosition": "50% 15%"
+        }
+      ],
+      "moreVideosHeading": "More Talks & Reels from @HeartfeltConcepts",
+      "moreVideos": [
+        {
+          "title": "Do’s and Don’ts to Pursue Your Hobbies!",
+          "meta": "16:00 · 1.3K views · YouTube",
+          "href": "https://www.youtube.com/watch?v=CXx2D89zDXI"
+        },
+        {
+          "title": "Consistency Is Greater Than Intensity!",
+          "meta": "3:01 · YouTube",
+          "href": "https://www.youtube.com/watch?v=kVSMblGB5A4"
+        },
+        {
+          "title": "Time Matrix and Personal Finance!",
+          "meta": "891 views · YouTube Short",
+          "href": "https://www.youtube.com/shorts/eDKWzBOJtq4"
+        },
+        {
+          "title": "Heartfelt Concepts Reel on Instagram",
+          "meta": "Reel · @heartfelt_concepts",
+          "href": "https://www.instagram.com/reel/DYFhrU-PZWO/?igsh=MWY2ZnVsdm5ubzIz"
+        }
+      ],
+      "gemsHeading": "Daily Gems on Instagram",
+      "gemsSubtitle": "Visual reminders on needs, discipline, and financial clarity from @heartfelt_concepts.",
+      "gems": [
+        {
+          "src": "/images/1.jpg.jpeg",
+          "fallbackSrc": "/images/4.jpg.jpeg",
+          "alt": "Quote by Vimal Rai Verma: Needs and wants differ; wise investors never confuse them.",
+          "caption": "Needs vs. Wants — Typographic Gem",
+          "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
+        },
+        {
+          "src": "/images/2.jpg.jpeg",
+          "fallbackSrc": "/images/1.jpg.jpeg",
+          "alt": "Quote by Vimal Rai Verma: Knowledge shows wealth's path; discipline gives drive to walk.",
+          "caption": "Knowledge & Discipline",
+          "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
+        },
+        {
+          "src": "/images/3.jpg.jpeg",
+          "fallbackSrc": "/images/4.jpg.jpeg",
+          "alt": "Quote by Vimal Rai Verma: Your net worth is the scoreboard of your financial freedom.",
+          "caption": "Scoreboard of Financial Freedom",
+          "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
+        },
+        {
+          "src": "/images/4.jpg.jpeg",
+          "fallbackSrc": "/images/1.jpg.jpeg",
+          "alt": "Portrait quote by Vimal Rai Verma: Needs and wants differ; wise investors never confuse them.",
+          "caption": "Wise Investors Never Confuse Them",
+          "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
+        }
+      ]
+    },
+    "testimonials": {
+      "heading": "What Audiences & Readers Say",
+      "subtitle": "Reflections from workshop organizers, corporate leaders, and readers of 365+1 Gems of Great Financial Life.",
+      "items": [
+        {
+          "name": "Rajeshwar Nair",
+          "role": "Head of People & Culture, NCR Enterprise Group",
+          "quote": "“What makes Vimal ji stand apart is his complete absence of product salesmanship. Our employees left his financial wellness session with genuine clarity on saving, discipline, and long-term peace of mind.”"
+        },
+        {
+          "name": "Ananya Deshmukh",
+          "role": "Founder & Reader, Mumbai",
+          "quote": "“Keeping 365+1 Gems of Great Financial Life on my bedside table has changed how my family talks about money. One page each morning offers a calm, practical reflection you can apply that very day.”"
+        },
+        {
+          "name": "Vikramaditya Mehta",
+          "role": "Managing Director, New Delhi",
+          "quote": "“Across 25 years in financial services, Vimal has stayed true to a rare principle: educate first and respect the listener’s intelligence. His Heartfelt Concepts talks feel like timeless counsel from a trusted mentor.”"
+        }
+      ]
+    },
+    "imageTestimonials": {
+      "heading": "Stories & Moments in Pictures",
+      "subtitle": "Visual testimonials from corporate workshops, keynote stages, advisory dialogues, and readers across India. Click any card to view full-size.",
+      "items": [
+        {
+          "src": "/images/Vimal Sir.png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "alt": "Corporate seminar led by Vimal Rai Verma",
+          "tag": "Corporate Seminar",
+          "name": "Rajeshwar Nair",
+          "role": "Head of People & Culture, NCR Enterprise Group",
+          "caption": "“Our employees left his financial wellness session with genuine clarity on saving, discipline, and long-term peace of mind.”",
+          "objectPosition": "50% 15%"
+        },
+        {
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "alt": "Executive boardroom financial wellness roundtable",
+          "tag": "Leadership Roundtable",
+          "name": "Vikramaditya Mehta",
+          "role": "Managing Director, New Delhi",
+          "caption": "“Educate first and respect the listener’s intelligence—his talks feel like timeless counsel from a trusted mentor.”",
+          "objectPosition": "50% 25%"
+        },
+        {
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+          "alt": "365+1 Gems book and daily reflection notes",
+          "tag": "Book Reader",
+          "name": "Ananya Deshmukh",
+          "role": "Founder & Reader, Mumbai",
+          "caption": "“One page each morning from 365+1 Gems offers a calm, practical reflection you can apply that very day.”"
+        },
+        {
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "alt": "Keynote stage address by Vimal Rai Verma",
+          "tag": "Keynote Forum",
+          "name": "Siddharth Kulkarni",
+          "role": "Vice President — Operations, Pune",
+          "caption": "“We gifted 365+1 Gems to our entire leadership team after his keynote—every page sparks thoughtful action.”",
+          "objectPosition": "50% 15%"
+        }
+      ]
+    }
+  },
+  "about": {
+    "biography": {
+      "heading": "A Student of Life. An Educator in Finance.",
+      "subtitle": "Nearly 25 years in the financial services industry—grounded in the belief that knowledge gains greater value when shared simply and honestly.",
+      "portrait": {
+        "src": "/images/Vimal Sir (1).png",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
+        "alt": "Authentic stage portrait of Vimal Rai Verma speaking into a microphone",
+        "objectPosition": "50% 12%"
+      },
+      "paragraphs": [
+        "Vimal Rai Verma is an Independent Financial Advisor with nearly 25 years of experience in the financial services industry. Throughout his career, his professional philosophy has centred on promoting genuine financial education and awareness rather than advocating any particular financial product.",
+        "He firmly believes that informed decisions, sound financial habits, and continuous learning are the true foundations of lasting financial well-being. Working closely with individuals, families, and corporate teams across changing economic cycles, he has seen firsthand how calm clarity—not complicated jargon—empowers people to build enduring security.",
+        "A self-described student of life, Vimal believes that knowledge gains greater value when shared. Through his published book 365+1 Gems of Great Financial Life, his keynote engagements, and his social platforms Heartfelt Concepts, he shares simple, everyday ideas that inspire readers and audiences to live a more fulfilling and financially independent life."
+      ]
+    },
+    "gallery": [
+      {
+        "src": "/images/Vimal Sir (2).png",
+        "fallbackSrc": "/images/Vimal Sir (1).png",
+        "alt": "Vimal Rai Verma answering audience questions during a financial awareness talk",
+        "caption": "Keynote Q&A on financial awareness and purposeful habits.",
+        "objectPosition": "50% 15%"
+      },
+      {
+        "src": "/images/Vimal Sir (3).png",
+        "fallbackSrc": "/images/Vimal Sir.png",
+        "alt": "Vimal Rai Verma in his advisory office with notes, guiding families on financial planning",
+        "caption": "Independent advisory sessions focused on clarity over product noise.",
+        "objectPosition": "50% 45%"
+      },
+      {
+        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).png",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "alt": "Vimal Rai Verma writing daily reflections in his notebook over tea",
+        "caption": "Writing daily reflections for Heartfelt Concepts and his upcoming book.",
+        "objectPosition": "50% 35%"
+      }
+    ],
+    "guidingPrinciples": {
+      "heading": "Guiding Principles",
+      "items": [
+        {
+          "title": "Education Over Products",
+          "description": "True financial confidence comes from understanding timeless principles, not chasing the loudest product pitch. When individuals grasp how money behaves over decades, they make calm, independent decisions for their families without fear or guesswork."
+        },
+        {
+          "title": "Discipline Over Luck",
+          "description": "Lasting financial freedom is never built on quick-rich formulas. It grows through simple wisdom, consistent action, and small thoughtful choices practiced steadily one day at a time."
+        }
+      ]
+    },
+    "careerMilestones": {
+      "heading": "Career Milestones",
+      "subtitle": "Key chapters across nearly 25 years in financial advisory, public speaking, and authorship.",
+      "items": [
+        {
+          "period": "Present Chapter",
+          "title": "Keynote Speaker, Author & Creator of Heartfelt Concepts",
+          "description": "Leading corporate financial wellness sessions, sharing life and money insights on Instagram (@heartfelt_concepts) and YouTube (@HeartfeltConcepts), and completing his upcoming second book."
+        },
+        {
+          "period": "Published Work",
+          "title": "Author of 365+1 Gems of Great Financial Life",
+          "description": "Published a 366-day practical guide offering one clear financial insight per page—complete with real-life examples, actionable steps, and reflective questions."
+        },
+        {
+          "period": "25+ Years",
+          "title": "Independent Financial Advisory Practice",
+          "description": "Advised thousands of individuals, families, and professionals across market cycles with an unwavering focus on financial literacy, ethical stewardship, and long-term habit formation."
+        }
+      ]
+    }
+  },
+  "business": {
+    "hero": {
+      "headline": "Keynote Speaking, Financial Wellness & Independent Advisory",
+      "subtitle": "Unbiased, plain-language talks and workshops for corporate teams, conferences, and families—backed by nearly 25 years of independent financial practice.",
+      "ctaLabel": "Inquire for a Session",
+      "ctaTopic": "Corporate Financial Wellness Workshop",
+      "image": {
+        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+        "fallbackSrc": "/images/Vimal Sir.png",
+        "alt": "Corporate financial education workshop led by Vimal Rai Verma",
+        "objectPosition": "50% 25%"
+      }
+    },
+    "filters": [
+      { "id": "all", "label": "All Engagements" },
+      { "id": "keynotes", "label": "Keynote Speaking" },
+      { "id": "workshops", "label": "Corporate Workshops" },
+      { "id": "education", "label": "Financial Education" }
+    ],
+    "practices": [
+      {
+        "category": "keynotes",
+        "title": "Keynote Speaking",
+        "challenge": "Audiences often leave financial or motivational events overwhelmed by technical jargon or short-lived hype that fades within days.",
+        "outcome": "Drawing on his 365+1 Gems philosophy, Vimal delivers 60-to-90 minute keynotes that connect personal discipline, emotional steadiness, and simple financial habits into practical daily action.",
+        "ctaLabel": "Request Keynote Availability",
+        "bookingTopic": "Keynote Speaking Inquiry",
+        "imagePosition": "left",
+        "image": {
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "fallbackSrc": "/images/Vimal Sir.png",
+          "alt": "Vimal Rai Verma delivering a keynote address on financial discipline and mindset",
+          "objectPosition": "50% 15%"
+        }
+      },
+      {
+        "category": "workshops",
+        "title": "Corporate Workshops",
+        "challenge": "Personal financial stress quietly impacts workplace focus, yet most corporate sessions are disguised product-selling pitches.",
+        "outcome": "Zero-pitch, interactive workshops where employees learn clear frameworks for budgeting, disciplined wealth building, risk protection, and calm long-term planning.",
+        "ctaLabel": "Organize a Team Workshop",
+        "bookingTopic": "Corporate Financial Wellness Workshop",
+        "imagePosition": "right",
+        "image": {
+          "src": "/images/Vimal Sir.png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+          "alt": "Vimal Rai Verma leading a corporate employee financial wellness seminar",
+          "objectPosition": "50% 15%"
+        }
+      },
+      {
+        "category": "education",
+        "title": "Financial Education & Independent Counsel",
+        "challenge": "Families and young professionals face endless financial noise without a trusted, unbiased framework for making life decisions.",
+        "outcome": "Nearly 25 years of independent advisory wisdom distilled into clear, education-first guidance—helping individuals align savings and goals with lasting peace of mind.",
+        "ctaLabel": "Connect With Vimal’s Office",
+        "bookingTopic": "Independent Financial Advisory Inquiry",
+        "imagePosition": "left",
+        "image": {
+          "src": "/images/Vimal Sir (3).png",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
+          "alt": "Vimal Rai Verma providing independent financial advisory counsel in his office",
+          "objectPosition": "50% 52%"
+        }
+      }
+    ],
+    "engagementFormats": {
+      "heading": "Engagement Formats & Speaking Topics",
+      "subtitle": "Tailored sessions for corporate leadership offsites, employee wellness programs, universities, and industry forums.",
+      "rows": [
+        {
+          "format": "Keynote Address",
+          "topic": "Clarity in Finance, Purpose in Life",
+          "duration": "60 – 90 Minutes",
+          "audience": "Conferences, Annual Meets & Leadership Conclaves"
+        },
+        {
+          "format": "Corporate Workshop",
+          "topic": "Building a Wealthier Mindset Without Product Hype",
+          "duration": "2.5 – 3 Hours",
+          "audience": "Corporate Teams, Founders & Young Professionals"
+        },
+        {
+          "format": "Youth & Campus Talk",
+          "topic": "First Paycheck to Financial Freedom: One Gem at a Time",
+          "duration": "75 Minutes",
+          "audience": "Business Schools, Universities & Early-Career Cohorts"
+        },
+        {
+          "format": "Author Fireside",
+          "topic": "365+1 Gems: Everyday Habits for Lasting Peace of Mind",
+          "duration": "60 Minutes",
+          "audience": "Reading Circles, Executive Forums & Community Events"
+        }
+      ]
+    },
+    "inquiryForm": {
+      "heading": "Speaking & Workshop Inquiry",
+      "subtitle": "Share your event date, organization, and audience profile. Vimal Rai Verma’s office will respond within one business day.",
+      "formats": [
+        "Keynote Address",
+        "Corporate Financial Wellness Workshop",
+        "Youth & Campus Session",
+        "Author Fireside & Bulk Book Event",
+        "Independent Advisory Inquiry"
+      ],
+      "confirmationMessage": "Thank you. Your speaking and workshop inquiry has been received by Vimal Rai Verma’s office, and we will respond within one business day."
+    }
+  },
+  "books": {
+    "header": {
+      "title": "Books by Vimal Rai Verma",
+      "subtitle": "Practical, jargon-free wisdom written to inspire wiser financial decisions, steady daily habits, and a fulfilling, independent life."
+    },
+    "publishedBook": {
+      "badge": "Published Edition · Available Now",
+      "title": "365+1 Gems of Great Financial Life",
+      "subtitle": "Achieving Financial Freedom is Simply Possible! A Lifetime of Financial Wisdom",
+      "description": "365+1 Gems of Great Financial Life brings together 366 simple, practical, and thought-provoking gems—each offering a valuable insight into managing money, building wealth, and living a financially meaningful life.",
+      "cover": {
+        "eyebrow": "Achieving Financial Freedom is Simply Possible!",
+        "topSubtitle": "A Lifetime of Financial Wisdom",
+        "number": "365+1",
+        "mainTitle": "Timeless Gems of Great Financial Life!",
+        "tagline": "A Gem for Every Day · A Wealthier Mindset for Life",
+        "author": "Vimal Rai Verma",
+        "edition": "Published Edition"
+      },
+      "highlightsTitle": "Six Key Highlights of the Book:",
+      "highlights": [
+        {
+          "label": "Simple Language:",
+          "text": "Written in easy-to-understand, everyday language, making financial wisdom accessible to everyone."
+        },
+        {
+          "label": "One Gem, One Page:",
+          "text": "Each gem is presented on a dedicated page for easy reading, reflection, and application."
+        },
+        {
+          "label": "Practical Examples:",
+          "text": "Relevant, illustrative examples help readers understand how each principle works in real-life situations."
+        },
+        {
+          "label": "Wealth-Building Insights:",
+          "text": "Every gem offers meaningful principles and practical steps to encourage better financial habits and decisions."
+        },
+        {
+          "label": "Thought-Provoking Questions:",
+          "text": "Carefully framed questions encourage self-reflection and help readers connect each lesson with their own lives."
+        },
+        {
+          "label": "Action-Oriented Learning:",
+          "text": "Clear takeaways and practical applications turn ideas into meaningful everyday actions."
+        }
+      ],
+      "quote": "“This book is not about complicated financial theories or quick-rich formulas. It is about simple wisdom, consistent action and timeless principles that can make a lasting difference.”",
+      "orderCta": "Order Copy",
+      "orderTopic": "Order Copy — 365+1 Gems of Great Financial Life",
+      "bulkOrderCta": "Corporate Bulk Order",
+      "bulkOrderTopic": "Corporate Bulk Order — 365+1 Gems of Great Financial Life"
+    },
+    "upcomingBook": {
+      "badge": "Currently in Manuscript · Forthcoming Release",
+      "title": "Second Book — Upcoming Release",
+      "paragraphs": [
+        "Building on the conversations and reader reflections sparked by 365+1 Gems of Great Financial Life and his Heartfelt Concepts series, Vimal Rai Verma is currently completing his second book.",
+        "Written in the same clear, reflective, and deeply human voice, this upcoming volume explores how conscious daily choices, emotional clarity, and quiet discipline shape both personal fulfillment and long-term financial independence."
+      ],
+      "image": {
+        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "alt": "Building to Endure — forthcoming second book by Vimal Rai Verma",
+        "objectPosition": "50% 50%"
+      },
+      "signup": {
+        "heading": "Early Reader Launch List",
+        "description": "Leave your email address to receive an announcement when the title, cover, and release date are unveiled.",
+        "placeholder": "Enter your email address",
+        "buttonLabel": "Notify Me on Launch"
+      }
+    },
+    "readerReflections": {
+      "heading": "Reader Reflections",
+      "items": [
+        {
+          "name": "Siddharth Kulkarni",
+          "role": "Vice President — Operations, Pune",
+          "quote": "“The one-gem-per-page format makes financial wisdom effortless to absorb. We gifted copies of 365+1 Gems to our entire leadership team as a practical daily companion.”"
+        },
+        {
+          "name": "Meenakshi Iyer",
+          "role": "Educator & Reader, Bengaluru",
+          "quote": "“Finally, a book on personal finance written without intimidating jargon or hidden product pitches. Every page ends with a question that makes you pause and reflect.”"
+        }
+      ]
+    }
+  },
+  "blogs": {
+    "header": {
+      "title": "Essays & Heartfelt Reflections",
+      "subtitle": "Practical notes on financial habits, calm leadership, and everyday lessons gathered as a student of life.",
+      "publishButtonLabel": "+ Publish New Article"
+    },
+    "categories": ["all", "Financial Habits", "Mindset & Life", "Leadership"],
+    "coverOptions": [
+      {
+        "label": "Keynote Auditorium Stage",
+        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png"
+      },
+      {
+        "label": "Author Writing Study",
+        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png"
+      },
+      {
+        "label": "Executive Workshop Roundtable",
+        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png"
+      },
+      {
+        "label": "Podcast & Reflection Studio",
+        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png"
+      }
+    ],
+    "initialPosts": [
+      {
+        "id": "essay-1",
+        "date": "December 2026",
+        "category": "Financial Habits",
+        "readTime": "4 min read",
+        "title": "Why Financial Education Matters More Than Any Product Pitch",
+        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+        "summary": "Over nearly 25 years as an Independent Financial Advisor, one truth has stood above all else: informed decisions and sound daily habits—not product hype—create lasting financial peace.",
+        "paragraphs": [
+          "In nearly twenty-five years of working with families and professionals in the financial services industry, I have observed a recurring pattern. Most people are surrounded by product recommendations, yet very few are taught the simple underlying principles of how money grows and protects a household.",
+          "When you understand why you are saving, how compounding rewards patience, and what risk truly means for your family’s long-term goals, financial anxiety begins to fade. You no longer chase trends or react impulsively to market headlines.",
+          "My philosophy has always been straightforward: promote financial education and awareness first. When knowledge leads the way, wise choices follow naturally."
+        ]
+      },
+      {
+        "id": "essay-2",
+        "date": "November 2026",
+        "category": "Mindset & Life",
+        "readTime": "4 min read",
+        "title": "One Gem a Day: Why Small Daily Reflections Shape Wealth",
+        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "summary": "Complex financial theories rarely change how we spend or save on an ordinary Wednesday. Inside the simple, one-page-a-day philosophy behind 365+1 Gems of Great Financial Life.",
+        "paragraphs": [
+          "When I began writing 365+1 Gems of Great Financial Life, I made a deliberate choice to avoid complicated financial formulas or quick-rich promises. Real life is lived one day at a time, and lasting financial independence is built the exact same way.",
+          "By placing one practical gem on a dedicated page—paired with a relatable example and a thought-provoking question—readers can pause for three quiet minutes each morning and connect a timeless principle directly to their own lives.",
+          "Over 366 days, those small moments of self-reflection quietly reshape how you earn, save, share, and think about wealth."
+        ]
+      },
+      {
+        "id": "essay-3",
+        "date": "October 2026",
+        "category": "Mindset & Life",
+        "readTime": "5 min read",
+        "title": "Being a Student of Life: Lessons Beyond the Balance Sheet",
+        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
+        "summary": "Money is only one part of a meaningful life. Reflections from my Heartfelt Concepts series on humility, continuous learning, and sharing wisdom with others.",
+        "paragraphs": [
+          "I have always considered myself a student of life first. Whether speaking with a young professional starting their first job or a retired couple reflecting on decades of hard work, every conversation carries a lesson worth preserving.",
+          "Knowledge gains greater value when it is shared openly and simply. That belief is what inspired Heartfelt Concepts—a space to share honest thoughts on both financial discipline and the everyday values that give wealth its true purpose.",
+          "When our financial habits align with gratitude, patience, and integrity, money stops being a source of constant worry and becomes a quiet enabler of freedom."
+        ]
+      },
+      {
+        "id": "essay-4",
+        "date": "September 2026",
+        "category": "Leadership",
+        "readTime": "4 min read",
+        "title": "Discipline Over Luck: Building a Wealthier Mindset for Life",
+        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+        "summary": "Achieving financial freedom is simply possible when leaders and families replace impulsive shortcuts with steady habits, clarity of purpose, and long-term patience.",
+        "paragraphs": [
+          "Many people quietly assume that financial freedom belongs only to those who catch a lucky break. Yet across two and a half decades in financial services, I have seen ordinary earners build extraordinary stability through consistent, unhurried discipline.",
+          "Luck is unpredictable, but daily habits are entirely within our control. Setting aside savings before spending, reviewing goals calmly once a year, and keeping life simple are practices anyone can begin today.",
+          "Financial freedom is built one gem, one habit, and one thoughtful decision at a time."
+        ]
+      }
+    ]
+  },
+  "bookingModal": {
+    "title": "Book Speaking or Consultation",
+    "subtitle": "Share your event details, corporate workshop inquiry, or book order request. Our office responds within one business day.",
+    "inquiryTypes": [
+      "Keynote Speaking Inquiry",
+      "Corporate Financial Wellness Workshop",
+      "Independent Financial Advisory Inquiry",
+      "Order Copy — 365+1 Gems of Great Financial Life",
+      "Corporate Bulk Order — 365+1 Gems of Great Financial Life"
+    ],
+    "confirmationMessage": "Thank you. Your request has been received by Vimal Rai Verma’s office, and we will respond within one business day."
+  }
+}

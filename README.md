@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vimal Rai Verma — Independent Financial Advisor, Keynote Speaker & Author
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)](https://react.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 
-First, run the development server:
+Modern editorial website for **Vimal Rai Verma** — Independent Financial Advisor with nearly 25 years of experience, Keynote Speaker, Author of *365+1 Gems of Great Financial Life*, and Creator of *Heartfelt Concepts*. Built with Next.js 16 (App Router, Turbopack), React 19, Tailwind CSS v4, and TypeScript.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+---
+
+## 🔗 Repository
+
+- **GitHub Repository**: [https://github.com/connecttws/Vimal_Sir_Wesbite_2](https://github.com/connecttws/Vimal_Sir_Wesbite_2)
+
+---
+
+## 🧭 App Router Pages & Structure
+
+- `/` (`src/app/page.tsx`) — Editorial home page featuring:
+  - `HeroSection`: Split editorial intro, booking modal CTA, social links (`@heartfelt_concepts`, `@HeartfeltConcepts`), and portrait
+  - `MilestonesGallerySection`: 4 milestone metrics (`25+ Years`, `366 Gems`, `10,000+ Lives Guided`, `2 Books`) and 4-photo visual strip
+  - `PhilosophyQuoteSection`: Centered serif pull-quote
+  - `CorePillarsSection`: 3 pillars linking to Business, Books, and Blogs
+  - `VideoSocialSection`: *Heartfelt Concepts* YouTube & Instagram video highlights
+  - `TestimonialsSection`: Audience and reader reflections
+- `/about` (`src/app/about/page.tsx`) — Biography, behind-the-stage gallery, Guiding Principles, and Career Milestones
+- `/business` (`src/app/business/page.tsx`) — Interactive category filter (`All Engagements`, `Keynote Speaking`, `Corporate Workshops`, `Financial Education`), engagement formats table, and Speaking & Workshop Inquiry form
+- `/books` (`src/app/books/page.tsx`) — Published book spotlight (*365+1 Gems of Great Financial Life* with 6 highlights & order actions), upcoming second book with interactive Early Reader Launch List signup, and reader reflections
+- `/blogs` (`src/app/blogs/page.tsx`) — Filterable essays grid (`Financial Habits`, `Mindset & Life`, `Leadership`), distraction-free serif `ArticleReaderModal`, and live `PublishArticleModal`
+
+---
+
+## 🎨 Design System & Tailwind CSS v4 Tokens
+
+Configured via `@theme inline` in [`src/app/globals.css`](src/app/globals.css) and documented in [`visual-data/design.json`](visual-data/design.json):
+
+- **Colors**:
+  - Background Canvas: `#FFFFFF` / Ivory Surface: `#F7F5F0` (`bg-ivory`)
+  - Slate Royal: `#162A3E` (`bg-slateRoyal`, `text-slateRoyal`) / Dark: `#0F1E2D` (`slateRoyalDark`)
+  - Antique Gold: `#A67C37` (`text-goldAntique`, `border-goldAntique`) / Dark: `#876329` (`goldAntiqueDark`)
+  - Ink Primary: `#1C1B18` (`text-ink`) / Muted: `#57544E` (`text-slateMuted`) / Hairline: `#E5E2DC` (`border-hairline`)
+- **Typography**:
+  - **Editorial Serif**: `Lora` (`next/font/google`, `.font-serif-editorial`)
+  - **UI Sans**: `Inter` (`next/font/google`)
+
+---
+
+## 📂 Project Structure
+
+```
+Vimal_Sir_Wesbite_2/
+├── public/
+│   ├── Gemini/                 # Generated visual assets
+│   └── images/                 # Portrait and event photography
+├── src/
+│   ├── app/
+│   │   ├── about/page.tsx      # About Us route
+│   │   ├── blogs/page.tsx      # Essays & Blogs route
+│   │   ├── books/page.tsx      # Published & Upcoming Books route
+│   │   ├── business/page.tsx   # Keynote & Corporate Workshops route
+│   │   ├── globals.css         # Tailwind CSS v4 @theme tokens & editorial utilities
+│   │   ├── layout.tsx          # Root layout with Inter/Lora fonts & SiteProvider
+│   │   └── page.tsx            # Home page
+│   ├── components/
+│   │   ├── about/              # About page sections
+│   │   ├── blogs/              # Blogs view, ArticleReaderModal & PublishArticleModal
+│   │   ├── books/              # Books sections & Early Reader Launch List
+│   │   ├── business/           # Business filters, formats table & inquiry form
+│   │   ├── home/               # Home page modular sections
+│   │   ├── BookingModal.tsx    # Global speaking/consultation/order modal
+│   │   ├── FallbackImage.tsx   # Image wrapper with automatic fallback
+│   │   ├── Footer.tsx          # Slate Royal footer
+│   │   ├── Header.tsx          # Sticky header + mobile navigation drawer
+│   │   └── SiteContext.tsx     # Global modal & blog state provider
+│   ├── lib/content.ts          # Typed content loader from visual-data/content.json
+│   └── types/site.ts           # TypeScript interfaces
+├── visual-data/
+│   ├── content.json            # Structured page & section content
+│   └── design.json             # Design tokens & typography scale
+├── next.config.ts
+├── package.json
+└── tsconfig.json
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 💻 Getting Started
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Prerequisites
+- Node.js 18.x or later
+- npm or pnpm
 
-## Learn More
+### Installation
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+# Navigate to the project directory
+cd "C:\Users\ashis\Desktop\Our TWS\Vimal_Sir_Wesbite_2"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Install dependencies
+npm install
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Run the development server
+npm run dev
+```
 
-## Deploy on Vercel
+Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Production Build & Lint
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# Run ESLint
+npm run lint
+
+# Build for production
+npm run build
+
+# Start production server
+npm run start
+```
