@@ -57,7 +57,7 @@ export default function BlogsView({
               </p>
             </div>
 
-            <div>
+            {/* <div>
               <button
                 type="button"
                 onClick={() => setIsPublishOpen(true)}
@@ -65,7 +65,7 @@ export default function BlogsView({
               >
                 {header.publishButtonLabel}
               </button>
-            </div>
+            </div> */}
           </div>
 
           <div className="flex flex-wrap gap-7 border-b border-hairline text-sm">
