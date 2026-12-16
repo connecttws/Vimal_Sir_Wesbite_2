@@ -1,4 +1,4 @@
-# Vimal Rai Verma — Independent Financial Advisor, Keynote Speaker & Author
+# Vimal Rai Verma — Independent Financial Advisor, Keynote Speaker & Author ..
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=flat-square&logo=react)](https://react.dev/)
