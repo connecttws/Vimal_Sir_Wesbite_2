@@ -3,6 +3,7 @@
 import React from "react";
 import type { SiteContent } from "@/types/site";
 import { useSite } from "../SiteContext";
+import FallbackImage from "../FallbackImage";
 
 interface PublishedBookSectionProps {
   book: SiteContent["books"]["publishedBook"];
@@ -19,7 +20,20 @@ export default function PublishedBookSection({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left: Editorial Book Presentation */}
           <div className="lg:col-span-5">
-            <div className="aspect-[4/5] rounded-[6px] overflow-hidden bg-slateRoyal max-w-md flex flex-col justify-between p-8 sm:p-10 text-white">
+            {book.image ? (
+              <div className="relative aspect-[4/5] rounded-[6px] overflow-hidden bg-white max-w-md border border-hairline">
+                <FallbackImage
+                  src={book.image.src}
+                  fallbackSrc={book.image.fallbackSrc}
+                  alt={book.image.alt}
+                  objectPosition={book.image.objectPosition}
+                  sizes="(max-width: 1024px) 92vw, 448px"
+                  priority
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            ) : (
+              <div className="aspect-[4/5] rounded-[6px] overflow-hidden bg-slateRoyal max-w-md flex flex-col justify-between p-8 sm:p-10 text-white">
               <div className="space-y-2 border-b border-white/15 pb-5">
                 <div className="text-xs tracking-widest uppercase text-goldAntique">
                   {book.cover.eyebrow}
@@ -48,6 +62,7 @@ export default function PublishedBookSection({
                 <span>{book.cover.edition}</span>
               </div>
             </div>
+            )}
           </div>
 
           {/* Right: Full Book Description & 6 Key Highlights */}

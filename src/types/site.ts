@@ -239,6 +239,7 @@ export interface SiteContent {
       title: string;
       subtitle: string;
       description: string;
+      image?: ImageAsset;
       cover: {
         eyebrow: string;
         topSubtitle: string;

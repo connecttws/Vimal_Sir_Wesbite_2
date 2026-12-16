@@ -102,7 +102,7 @@
         },
         {
           "title": "Published & Forthcoming Books",
-          "description": "Discover 365+1 Gems of Great Financial Life—366 one-page insights for everyday wealth wisdom—alongside a preview of his upcoming second volume.",
+          "description": "Discover 365+1 Gems of Great Financial Life—366 one-page insights for everyday wealth wisdom—alongside The 07 Golden Rules to Achieve Any Milestone!",
           "ctaLabel": "View Books",
           "href": "/books",
           "image": {
@@ -470,6 +470,12 @@
       "title": "365+1 Gems of Great Financial Life",
       "subtitle": "Achieving Financial Freedom is Simply Possible! A Lifetime of Financial Wisdom",
       "description": "365+1 Gems of Great Financial Life brings together 366 simple, practical, and thought-provoking gems—each offering a valuable insight into managing money, building wealth, and living a financially meaningful life.",
+      "image": {
+        "src": "/Books/1797415520277.webp",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
+        "alt": "365+1 Gems of Great Financial Life — hardcover book by Vimal Rai Verma",
+        "objectPosition": "50% 50%"
+      },
       "cover": {
         "eyebrow": "Achieving Financial Freedom is Simply Possible!",
         "topSubtitle": "A Lifetime of Financial Wisdom",
@@ -513,21 +519,21 @@
       "bulkOrderTopic": "Corporate Bulk Order — 365+1 Gems of Great Financial Life"
     },
     "upcomingBook": {
-      "badge": "Currently in Manuscript · Forthcoming Release",
-      "title": "Second Book — Upcoming Release",
+      "badge": "Second Book · Practical Guide to Life & Wealth",
+      "title": "The 07 Golden Rules to Achieve Any Milestone!",
       "paragraphs": [
-        "Building on the conversations and reader reflections sparked by 365+1 Gems of Great Financial Life and his Heartfelt Concepts series, Vimal Rai Verma is currently completing his second book.",
-        "Written in the same clear, reflective, and deeply human voice, this upcoming volume explores how conscious daily choices, emotional clarity, and quiet discipline shape both personal fulfillment and long-term financial independence."
+        "An ordinary man’s manual for being and living an extraordinary life—a practical guide to success in career, wealth, health, relationships, and everyday living.",
+        "Drawing from nearly 25 years of mentoring and his Heartfelt Concepts series, this volume brings together 15 real-world case studies covering health, finance, relationships, leadership, digital intoxication, and more."
       ],
       "image": {
-        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
-        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
-        "alt": "Building to Endure — forthcoming second book by Vimal Rai Verma",
+        "src": "/Books/1797415513023.webp",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
+        "alt": "The 07 Golden Rules to Achieve Any Milestone! — book by Vimal Rai Verma",
         "objectPosition": "50% 50%"
       },
       "signup": {
         "heading": "Early Reader Launch List",
-        "description": "Leave your email address to receive an announcement when the title, cover, and release date are unveiled.",
+        "description": "Leave your email address to receive release updates and ordering details for The 07 Golden Rules to Achieve Any Milestone!",
         "placeholder": "Enter your email address",
         "buttonLabel": "Notify Me on Launch"
       }
@@ -571,6 +577,10 @@
       {
         "label": "Podcast & Reflection Studio",
         "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.webp"
+      },
+      {
+        "label": "Books & Forthcoming Edition",
+        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp"
       }
     ],
     "initialPosts": [
