@@ -47,12 +47,13 @@ export default function ImageTestimonialsSection({
               onClick={() => setSelectedItem(item)}
               className="group text-left rounded-[6px] border border-hairline bg-ivory/40 hover:bg-ivory hover:border-goldAntique/60 transition overflow-hidden flex flex-col cursor-pointer"
             >
-              <div className="aspect-[4/3] w-full overflow-hidden bg-ivory relative">
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-ivory">
                 <FallbackImage
                   src={item.src}
                   fallbackSrc={item.fallbackSrc}
                   alt={item.alt}
                   objectPosition={item.objectPosition}
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 270px"
                   className="w-full h-full object-cover group-hover:scale-[1.03] transition duration-300"
                 />
                 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-[4px] bg-white/95 text-[11px] font-medium text-slateRoyal border border-hairline">
@@ -104,6 +105,10 @@ export default function ImageTestimonialsSection({
                 src={selectedItem.src}
                 fallbackSrc={selectedItem.fallbackSrc}
                 alt={selectedItem.alt}
+                fill={false}
+                width={1200}
+                height={900}
+                sizes="(max-width: 768px) 92vw, 640px"
                 className="w-full max-h-[65vh] object-contain"
               />
             </div>

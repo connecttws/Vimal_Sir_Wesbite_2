@@ -44,11 +44,12 @@ export default function ArticleReaderModal({
           {post.title}
         </h2>
 
-        <div className="aspect-[16/9] rounded-[6px] overflow-hidden bg-ivory mb-8">
+        <div className="relative aspect-[16/9] rounded-[6px] overflow-hidden bg-ivory mb-8">
           <FallbackImage
             src={post.image}
-            fallbackSrc="/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png"
+            fallbackSrc="/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp"
             alt={post.title}
+            sizes="(max-width: 768px) 92vw, 576px"
             className="w-full h-full object-cover"
           />
         </div>

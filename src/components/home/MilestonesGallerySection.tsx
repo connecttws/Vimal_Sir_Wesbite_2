@@ -30,12 +30,13 @@ export default function MilestonesGallerySection({
         <div className="pt-12 border-t border-hairline grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {photos.map((photo) => (
             <div key={photo.caption}>
-              <div className="aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
+              <div className="relative aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
                 <FallbackImage
                   src={photo.src}
                   fallbackSrc={photo.fallbackSrc}
                   alt={photo.alt}
                   objectPosition={photo.objectPosition}
+                  sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 270px"
                   className="w-full h-full object-cover"
                 />
               </div>

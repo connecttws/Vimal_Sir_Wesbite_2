@@ -27,12 +27,13 @@ export default function UpcomingBookSection({
       <div className="max-w-6xl mx-auto px-5 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           <div className="lg:col-span-5">
-            <div className="aspect-[4/5] rounded-[6px] overflow-hidden bg-ivory max-w-md">
+            <div className="relative aspect-[4/5] rounded-[6px] overflow-hidden bg-ivory max-w-md">
               <FallbackImage
                 src={book.image.src}
                 fallbackSrc={book.image.fallbackSrc}
                 alt={book.image.alt}
                 objectPosition={book.image.objectPosition}
+                sizes="(max-width: 1024px) 92vw, 448px"
                 className="w-full h-full object-cover"
               />
             </div>

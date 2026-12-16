@@ -80,6 +80,7 @@ export default function VideoSocialSection({
                   fallbackSrc={video.fallbackSrc}
                   alt={video.title}
                   objectPosition={video.objectPosition}
+                  sizes="(max-width: 768px) 92vw, 360px"
                   className="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
                 />
                 <div className="absolute inset-0 bg-ink/20 group-hover:bg-ink/30 transition flex items-center justify-center">
@@ -166,11 +167,12 @@ export default function VideoSocialSection({
                   rel="noopener noreferrer"
                   className="group block space-y-2.5"
                 >
-                  <div className="aspect-[4/5] rounded-[6px] overflow-hidden bg-ink border border-hairline">
+                  <div className="relative aspect-[4/5] rounded-[6px] overflow-hidden bg-ink border border-hairline">
                     <FallbackImage
                       src={gem.src}
                       fallbackSrc={gem.fallbackSrc}
                       alt={gem.alt}
+                      sizes="(max-width: 1024px) 46vw, 270px"
                       className="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
                     />
                   </div>

@@ -15,12 +15,13 @@ export default function AboutGallerySection({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {photos.map((photo) => (
             <div key={photo.caption}>
-              <div className="aspect-square rounded-[6px] overflow-hidden bg-white">
+              <div className="relative aspect-square rounded-[6px] overflow-hidden bg-white">
                 <FallbackImage
                   src={photo.src}
                   fallbackSrc={photo.fallbackSrc}
                   alt={photo.alt}
                   objectPosition={photo.objectPosition}
+                  sizes="(max-width: 768px) 92vw, 360px"
                   className="w-full h-full object-cover"
                 />
               </div>

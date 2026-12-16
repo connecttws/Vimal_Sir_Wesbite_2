@@ -37,8 +37,8 @@
       "primaryCta": "Book a Keynote",
       "secondaryCta": "Explore His Book",
       "portrait": {
-        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
-        "fallbackSrc": "/images/Vimal Sir (1).png",
+        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+        "fallbackSrc": "/images/Vimal Sir (1).webp",
         "alt": "Portrait of Vimal Rai Verma seated in his study library",
         "objectPosition": "50% 15%"
       }
@@ -52,28 +52,28 @@
       ],
       "photos": [
         {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "alt": "Vimal Rai Verma delivering a keynote address on an auditorium stage",
           "caption": "Keynote Address on Financial Clarity",
           "objectPosition": "50% 15%"
         },
         {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "alt": "Vimal Rai Verma leading an interactive corporate financial wellness roundtable",
           "caption": "Corporate Financial Wellness Roundtable",
           "objectPosition": "50% 25%"
         },
         {
-          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
           "alt": "Hardcover financial wisdom book alongside handwritten manuscript notes and reading glasses",
           "caption": "365+1 Gems of Great Financial Life"
         },
         {
-          "src": "/images/Vimal Sir.png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "src": "/images/Vimal Sir.webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
           "alt": "Vimal Rai Verma speaking with leaders at an executive financial awareness seminar",
           "caption": "Fireside Dialogue on Long-Term Stewardship",
           "objectPosition": "50% 15%"
@@ -94,8 +94,8 @@
           "ctaLabel": "Explore Business & Speaking",
           "href": "/business",
           "image": {
-            "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
-            "fallbackSrc": "/images/Vimal Sir.png",
+            "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
+            "fallbackSrc": "/images/Vimal Sir.webp",
             "alt": "Corporate financial education and executive boardroom workshop led by Vimal Rai Verma",
             "objectPosition": "50% 25%"
           }
@@ -106,8 +106,8 @@
           "ctaLabel": "View Books",
           "href": "/books",
           "image": {
-            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
-            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
             "alt": "Published wisdom book, handwritten notes, and study desk of Vimal Rai Verma"
           }
         },
@@ -117,8 +117,8 @@
           "ctaLabel": "Read Latest Essays",
           "href": "/blogs",
           "image": {
-            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).png",
-            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+            "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).webp",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
             "alt": "Vimal Rai Verma writing daily reflections in his notebook over tea",
             "objectPosition": "50% 20%"
           }
@@ -133,24 +133,24 @@
           "title": "Mindfulness — An Important Concept for Everyday Life and Success",
           "meta": "11:15 · 1.2K views · YouTube · @HeartfeltConcepts",
           "href": "https://www.youtube.com/watch?v=ZgugVCE6Cv0",
-          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
           "objectPosition": "50% 20%"
         },
         {
           "title": "7 Golden Rules to Achieve Any Milestone!",
           "meta": "5:51 · YouTube · @HeartfeltConcepts",
           "href": "https://www.youtube.com/watch?v=k3vwwX4bEAY",
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "objectPosition": "50% 15%"
         },
         {
           "title": "Does Your Money Work Harder Than You?",
           "meta": "2:07 · YouTube · @HeartfeltConcepts",
           "href": "https://www.youtube.com/watch?v=RPNcIJWVPQI",
-          "src": "/images/Vimal Sir.png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
+          "src": "/images/Vimal Sir.webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.webp",
           "objectPosition": "50% 15%"
         }
       ],
@@ -181,29 +181,29 @@
       "gemsSubtitle": "Visual reminders on needs, discipline, and financial clarity from @heartfelt_concepts.",
       "gems": [
         {
-          "src": "/images/1.jpg.jpeg",
-          "fallbackSrc": "/images/4.jpg.jpeg",
+          "src": "/images/1.webp",
+          "fallbackSrc": "/images/4.webp",
           "alt": "Quote by Vimal Rai Verma: Needs and wants differ; wise investors never confuse them.",
           "caption": "Needs vs. Wants — Typographic Gem",
           "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
         },
         {
-          "src": "/images/2.jpg.jpeg",
-          "fallbackSrc": "/images/1.jpg.jpeg",
+          "src": "/images/2.webp",
+          "fallbackSrc": "/images/1.webp",
           "alt": "Quote by Vimal Rai Verma: Knowledge shows wealth's path; discipline gives drive to walk.",
           "caption": "Knowledge & Discipline",
           "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
         },
         {
-          "src": "/images/3.jpg.jpeg",
-          "fallbackSrc": "/images/4.jpg.jpeg",
+          "src": "/images/3.webp",
+          "fallbackSrc": "/images/4.webp",
           "alt": "Quote by Vimal Rai Verma: Your net worth is the scoreboard of your financial freedom.",
           "caption": "Scoreboard of Financial Freedom",
           "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
         },
         {
-          "src": "/images/4.jpg.jpeg",
-          "fallbackSrc": "/images/1.jpg.jpeg",
+          "src": "/images/4.webp",
+          "fallbackSrc": "/images/1.webp",
           "alt": "Portrait quote by Vimal Rai Verma: Needs and wants differ; wise investors never confuse them.",
           "caption": "Wise Investors Never Confuse Them",
           "href": "https://www.instagram.com/heartfelt_concepts?knvt=a2F3dGV4dnJwNHFw"
@@ -236,8 +236,8 @@
       "subtitle": "Visual testimonials from corporate workshops, keynote stages, advisory dialogues, and readers across India. Click any card to view full-size.",
       "items": [
         {
-          "src": "/images/Vimal Sir.png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+          "src": "/images/Vimal Sir.webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
           "alt": "Corporate seminar led by Vimal Rai Verma",
           "tag": "Corporate Seminar",
           "name": "Rajeshwar Nair",
@@ -246,8 +246,8 @@
           "objectPosition": "50% 15%"
         },
         {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "alt": "Executive boardroom financial wellness roundtable",
           "tag": "Leadership Roundtable",
           "name": "Vikramaditya Mehta",
@@ -256,8 +256,8 @@
           "objectPosition": "50% 25%"
         },
         {
-          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
+          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
           "alt": "365+1 Gems book and daily reflection notes",
           "tag": "Book Reader",
           "name": "Ananya Deshmukh",
@@ -265,8 +265,8 @@
           "caption": "“One page each morning from 365+1 Gems offers a calm, practical reflection you can apply that very day.”"
         },
         {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "alt": "Keynote stage address by Vimal Rai Verma",
           "tag": "Keynote Forum",
           "name": "Siddharth Kulkarni",
@@ -282,8 +282,8 @@
       "heading": "A Student of Life. An Educator in Finance.",
       "subtitle": "Nearly 25 years in the financial services industry—grounded in the belief that knowledge gains greater value when shared simply and honestly.",
       "portrait": {
-        "src": "/images/Vimal Sir (1).png",
-        "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
+        "src": "/images/Vimal Sir (1).webp",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
         "alt": "Authentic stage portrait of Vimal Rai Verma speaking into a microphone",
         "objectPosition": "50% 12%"
       },
@@ -295,22 +295,22 @@
     },
     "gallery": [
       {
-        "src": "/images/Vimal Sir (2).png",
-        "fallbackSrc": "/images/Vimal Sir (1).png",
+        "src": "/images/Vimal Sir (2).webp",
+        "fallbackSrc": "/images/Vimal Sir (1).webp",
         "alt": "Vimal Rai Verma answering audience questions during a financial awareness talk",
         "caption": "Keynote Q&A on financial awareness and purposeful habits.",
         "objectPosition": "50% 15%"
       },
       {
-        "src": "/images/Vimal Sir (3).png",
-        "fallbackSrc": "/images/Vimal Sir.png",
+        "src": "/images/Vimal Sir (3).webp",
+        "fallbackSrc": "/images/Vimal Sir.webp",
         "alt": "Vimal Rai Verma in his advisory office with notes, guiding families on financial planning",
         "caption": "Independent advisory sessions focused on clarity over product noise.",
         "objectPosition": "50% 45%"
       },
       {
-        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).png",
-        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (1).webp",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
         "alt": "Vimal Rai Verma writing daily reflections in his notebook over tea",
         "caption": "Writing daily reflections for Heartfelt Concepts and his upcoming book.",
         "objectPosition": "50% 35%"
@@ -358,8 +358,8 @@
       "ctaLabel": "Inquire for a Session",
       "ctaTopic": "Corporate Financial Wellness Workshop",
       "image": {
-        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
-        "fallbackSrc": "/images/Vimal Sir.png",
+        "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
+        "fallbackSrc": "/images/Vimal Sir.webp",
         "alt": "Corporate financial education workshop led by Vimal Rai Verma",
         "objectPosition": "50% 25%"
       }
@@ -380,8 +380,8 @@
         "bookingTopic": "Keynote Speaking Inquiry",
         "imagePosition": "left",
         "image": {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
-          "fallbackSrc": "/images/Vimal Sir.png",
+          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
+          "fallbackSrc": "/images/Vimal Sir.webp",
           "alt": "Vimal Rai Verma delivering a keynote address on financial discipline and mindset",
           "objectPosition": "50% 15%"
         }
@@ -395,8 +395,8 @@
         "bookingTopic": "Corporate Financial Wellness Workshop",
         "imagePosition": "right",
         "image": {
-          "src": "/images/Vimal Sir.png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+          "src": "/images/Vimal Sir.webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
           "alt": "Vimal Rai Verma leading a corporate employee financial wellness seminar",
           "objectPosition": "50% 15%"
         }
@@ -410,8 +410,8 @@
         "bookingTopic": "Independent Financial Advisory Inquiry",
         "imagePosition": "left",
         "image": {
-          "src": "/images/Vimal Sir (3).png",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).png",
+          "src": "/images/Vimal Sir (3).webp",
+          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
           "alt": "Vimal Rai Verma providing independent financial advisory counsel in his office",
           "objectPosition": "50% 52%"
         }
@@ -520,8 +520,8 @@
         "Written in the same clear, reflective, and deeply human voice, this upcoming volume explores how conscious daily choices, emotional clarity, and quiet discipline shape both personal fulfillment and long-term financial independence."
       ],
       "image": {
-        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).png",
-        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
+        "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
         "alt": "Building to Endure — forthcoming second book by Vimal Rai Verma",
         "objectPosition": "50% 50%"
       },
@@ -558,19 +558,19 @@
     "coverOptions": [
       {
         "label": "Keynote Auditorium Stage",
-        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png"
+        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp"
       },
       {
         "label": "Author Writing Study",
-        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png"
+        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp"
       },
       {
         "label": "Executive Workshop Roundtable",
-        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png"
+        "url": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp"
       },
       {
         "label": "Podcast & Reflection Studio",
-        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png"
+        "url": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.webp"
       }
     ],
     "initialPosts": [
@@ -580,7 +580,7 @@
         "category": "Financial Habits",
         "readTime": "4 min read",
         "title": "Why Financial Education Matters More Than Any Product Pitch",
-        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).png",
+        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
         "summary": "Over nearly 25 years as an Independent Financial Advisor, one truth has stood above all else: informed decisions and sound daily habits—not product hype—create lasting financial peace.",
         "paragraphs": [
           "In nearly twenty-five years of working with families and professionals in the financial services industry, I have observed a recurring pattern. Most people are surrounded by product recommendations, yet very few are taught the simple underlying principles of how money grows and protects a household.",
@@ -594,7 +594,7 @@
         "category": "Mindset & Life",
         "readTime": "4 min read",
         "title": "One Gem a Day: Why Small Daily Reflections Shape Wealth",
-        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png",
+        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
         "summary": "Complex financial theories rarely change how we spend or save on an ordinary Wednesday. Inside the simple, one-page-a-day philosophy behind 365+1 Gems of Great Financial Life.",
         "paragraphs": [
           "When I began writing 365+1 Gems of Great Financial Life, I made a deliberate choice to avoid complicated financial formulas or quick-rich promises. Real life is lived one day at a time, and lasting financial independence is built the exact same way.",
@@ -608,7 +608,7 @@
         "category": "Mindset & Life",
         "readTime": "5 min read",
         "title": "Being a Student of Life: Lessons Beyond the Balance Sheet",
-        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.png",
+        "image": "/Gemini/Gemini_Generated_Image_e546263e15f85d57.webp",
         "summary": "Money is only one part of a meaningful life. Reflections from my Heartfelt Concepts series on humility, continuous learning, and sharing wisdom with others.",
         "paragraphs": [
           "I have always considered myself a student of life first. Whether speaking with a young professional starting their first job or a retired couple reflecting on decades of hard work, every conversation carries a lesson worth preserving.",
@@ -622,7 +622,7 @@
         "category": "Leadership",
         "readTime": "4 min read",
         "title": "Discipline Over Luck: Building a Wealthier Mindset for Life",
-        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.png",
+        "image": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
         "summary": "Achieving financial freedom is simply possible when leaders and families replace impulsive shortcuts with steady habits, clarity of purpose, and long-term patience.",
         "paragraphs": [
           "Many people quietly assume that financial freedom belongs only to those who catch a lucky break. Yet across two and a half decades in financial services, I have seen ordinary earners build extraordinary stability through consistent, unhurried discipline.",

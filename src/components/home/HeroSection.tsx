@@ -111,12 +111,14 @@ export default function HeroSection({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="aspect-[4/5] rounded-[6px] overflow-hidden bg-ivory max-w-md mx-auto lg:ml-auto">
+            <div className="relative aspect-[4/5] rounded-[6px] overflow-hidden bg-ivory max-w-md mx-auto lg:ml-auto">
               <FallbackImage
                 src={portrait.src}
                 fallbackSrc={portrait.fallbackSrc}
                 alt={portrait.alt}
                 objectPosition={portrait.objectPosition ?? "50% 15%"}
+                sizes="(max-width: 1024px) 92vw, 448px"
+                priority
                 className="w-full h-full object-cover"
               />
             </div>

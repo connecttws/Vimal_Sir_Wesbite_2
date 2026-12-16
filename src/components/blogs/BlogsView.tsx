@@ -98,12 +98,13 @@ export default function BlogsView({
                 <button
                   type="button"
                   onClick={() => setReadingPost(post)}
-                  className="block w-full aspect-[16/10] rounded-[6px] overflow-hidden bg-white cursor-pointer group"
+                  className="relative block w-full aspect-[16/10] rounded-[6px] overflow-hidden bg-white cursor-pointer group"
                 >
                   <FallbackImage
                     src={post.image}
-                    fallbackSrc="/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).png"
+                    fallbackSrc="/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp"
                     alt={post.title}
+                    sizes="(max-width: 768px) 92vw, 540px"
                     className="w-full h-full object-cover group-hover:scale-[1.02] transition duration-300"
                   />
                 </button>

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 
 interface FallbackImageProps {
   src: string;
@@ -8,6 +9,11 @@ interface FallbackImageProps {
   alt: string;
   className?: string;
   objectPosition?: string;
+  sizes?: string;
+  priority?: boolean;
+  fill?: boolean;
+  width?: number;
+  height?: number;
 }
 
 export default function FallbackImage({
@@ -16,20 +22,50 @@ export default function FallbackImage({
   alt,
   className = "",
   objectPosition,
+  sizes = "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw",
+  priority = false,
+  fill = true,
+  width = 1200,
+  height = 900,
 }: FallbackImageProps) {
-  const [imgSrc, setImgSrc] = useState(src);
+  const [failedSrc, setFailedSrc] = useState<string | null>(null);
+  const resolvedSrc = failedSrc === src ? fallbackSrc : src;
+
+  const handleError = () => {
+    if (resolvedSrc !== fallbackSrc) {
+      setFailedSrc(src);
+    }
+  };
+
+  const style = objectPosition ? { objectPosition } : undefined;
+
+  if (!fill) {
+    return (
+      <Image
+        src={resolvedSrc}
+        alt={alt}
+        width={width}
+        height={height}
+        sizes={sizes}
+        quality={85}
+        priority={priority}
+        style={style}
+        onError={handleError}
+        className={className}
+      />
+    );
+  }
 
   return (
-    // eslint-disable-next-line @next/next/no-img-element
-    <img
-      src={imgSrc}
+    <Image
+      src={resolvedSrc}
       alt={alt}
-      style={objectPosition ? { objectPosition } : undefined}
-      onError={() => {
-        if (imgSrc !== fallbackSrc) {
-          setImgSrc(fallbackSrc);
-        }
-      }}
+      fill
+      sizes={sizes}
+      quality={85}
+      priority={priority}
+      style={style}
+      onError={handleError}
       className={className}
     />
   );

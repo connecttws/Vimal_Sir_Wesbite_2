@@ -29,12 +29,13 @@ export default function CorePillarsSection({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           {pillars.map((pillar) => (
             <div key={pillar.title} className="space-y-4">
-              <div className="aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
+              <div className="relative aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
                 <FallbackImage
                   src={pillar.image.src}
                   fallbackSrc={pillar.image.fallbackSrc}
                   alt={pillar.image.alt}
                   objectPosition={pillar.image.objectPosition}
+                  sizes="(max-width: 768px) 92vw, 360px"
                   className="w-full h-full object-cover"
                 />
               </div>

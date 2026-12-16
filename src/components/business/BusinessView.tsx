@@ -47,12 +47,14 @@ export default function BusinessView({ data }: BusinessViewProps) {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="aspect-[16/10] rounded-[6px] overflow-hidden bg-ivory">
+              <div className="relative aspect-[16/10] rounded-[6px] overflow-hidden bg-ivory">
                 <FallbackImage
                   src={data.hero.image.src}
                   fallbackSrc={data.hero.image.fallbackSrc}
                   alt={data.hero.image.alt}
                   objectPosition={data.hero.image.objectPosition}
+                  sizes="(max-width: 1024px) 92vw, 540px"
+                  priority
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -94,12 +96,13 @@ export default function BusinessView({ data }: BusinessViewProps) {
                   practice.imagePosition === "right" ? "lg:order-2" : ""
                 }`}
               >
-                <div className="aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
+                <div className="relative aspect-[4/3] rounded-[6px] overflow-hidden bg-white">
                   <FallbackImage
                     src={practice.image.src}
                     fallbackSrc={practice.image.fallbackSrc}
                     alt={practice.image.alt}
                     objectPosition={practice.image.objectPosition}
+                    sizes="(max-width: 1024px) 92vw, 540px"
                     className="w-full h-full object-cover"
                   />
                 </div>
