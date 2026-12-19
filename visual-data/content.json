@@ -13,7 +13,8 @@
       { "id": "about", "label": "About Us", "href": "/about" },
       { "id": "business", "label": "Business", "href": "/business" },
       { "id": "books", "label": "Books", "href": "/books" },
-      { "id": "blogs", "label": "Blogs", "href": "/blogs" }
+      { "id": "blogs", "label": "Blogs", "href": "/blogs" },
+      { "id": "testimonials", "label": "Testimonials", "href": "/testimonials" }
     ],
     "socials": {
       "instagram": {
@@ -211,70 +212,131 @@
       ]
     },
     "testimonials": {
-      "heading": "What Audiences & Readers Say",
-      "subtitle": "Reflections from workshop organizers, corporate leaders, and readers of 365+1 Gems of Great Financial Life.",
+      "heading": "Client Stories & Words of Trust",
+      "subtitle": "Long-standing families, doctors, founders, and corporate leaders share what 15 to 24+ years of unbiased financial guidance has meant to their lives.",
+      "ctaLabel": "View All Client Testimonials",
       "items": [
         {
-          "name": "Rajeshwar Nair",
-          "role": "Head of People & Culture, NCR Enterprise Group",
-          "quote": "“What makes Vimal ji stand apart is his complete absence of product salesmanship. Our employees left his financial wellness session with genuine clarity on saving, discipline, and long-term peace of mind.”"
+          "id": "client-kulwant-arora",
+          "name": "Kulwant Arora",
+          "role": "Founder, Arora Electricals",
+          "tenure": "22 Years Together",
+          "quote": "“22 years is not just a number — it is a journey of trust. You have not just been my Financial Advisor, you have been my guide, my well-wisher, and a true friend of our family.”",
+          "paragraphs": [
+            "Dear Vimal Bhai, 22 years is not just a number — it is a journey of trust.",
+            "For the last 22 years, you have not just been my Financial Advisor, you have been my guide, my well-wisher, and a true friend of our family. In every ups and downs, you stood with me with honest advice, patience, and wisdom. Whatever stability and growth our family has achieved today, a big credit goes to your guidance.",
+            "Thank you for always thinking of my family’s future as your own. You have always believed in educating your clients as your loved ones with deep detailing like a Professor. May God bless you with good health, happiness, and continued success. I pray our association continues for many more years."
+          ],
+          "initials": "KA",
+          "image": {
+            "src": "/testimo/test2.jpeg",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+            "alt": "Kulwant Arora — Founder, Arora Electricals",
+            "objectPosition": "50% 25%"
+          }
         },
         {
-          "name": "Ananya Deshmukh",
-          "role": "Founder & Reader, Mumbai",
-          "quote": "“Keeping 365+1 Gems of Great Financial Life on my bedside table has changed how my family talks about money. One page each morning offers a calm, practical reflection you can apply that very day.”"
+          "id": "client-pradeep-minocha",
+          "name": "Pradeep Minocha",
+          "role": "Senior Director, Optum",
+          "tenure": "24 Years Investing",
+          "quote": "“What I particularly appreciate is not just the excellent returns achieved consistently over the long term, but the thought, research and analysis behind every recommendation.”",
+          "paragraphs": [
+            "Dear Vimal Ji, what I particularly appreciate about the way you manage our investments is not just the excellent returns you’ve helped us achieve consistently over the long term, but the thought, research and analysis behind every recommendation.",
+            "You take the time to explain the rationale, the opportunities, the risks and the bigger picture, which builds confidence and makes the entire investment journey much more meaningful. Thank you for being such a trusted partner in our financial journey!"
+          ],
+          "initials": "PM",
+          "image": {
+            "src": "/testimo/test5.webp",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+            "alt": "Pradeep Minocha — Senior Director, Optum",
+            "objectPosition": "50% 18%"
+          }
         },
         {
-          "name": "Vikramaditya Mehta",
-          "role": "Managing Director, New Delhi",
-          "quote": "“Across 25 years in financial services, Vimal has stayed true to a rare principle: educate first and respect the listener’s intelligence. His Heartfelt Concepts talks feel like timeless counsel from a trusted mentor.”"
+          "id": "client-s-jayanti",
+          "name": "Mr. S. Jayanti",
+          "role": "Owner, Lifecare Physio Clinic, Gurgaon",
+          "tenure": "20+ Years Investing",
+          "quote": "“Vimal Rai Verma ji is not just a wonderful human being but also a very thoughtful and prudent investment advisor who has guided my family and me with sound financial advice.”",
+          "paragraphs": [
+            "Vimal Rai Verma ji is not just a wonderful human being but also a very thoughtful and prudent investment advisor. He has guided my family and me with sound financial advice, a clear understanding of our needs, and a sensible approach to investments.",
+            "His guidance has helped us make informed decisions and achieve good returns. Thank you, Vimal ji, for your continued support, dedication and sincerity. Wishing you more success ahead. Keep up the excellent work!"
+          ],
+          "initials": "SJ",
+          "image": {
+            "src": "/testimo/test3.webp",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+            "alt": "Mr. S. Jayanti — Owner, Lifecare Physio Clinic, Gurgaon",
+            "objectPosition": "50% 18%"
+          }
+        },
+        {
+          "id": "client-nandita-basu-roy",
+          "name": "Dr. Nandita Basu Roy",
+          "role": "Retired Educator, Reputed School",
+          "tenure": "15+ Years Together",
+          "quote": "“His integrity, professionalism, deep expertise, and unwavering commitment to his clients are truly outstanding. Above all, he is someone I trust implicitly.”",
+          "paragraphs": [
+            "I have had the pleasure of working with him for over 15 years, and I can confidently say that he is exceptional in every sense. His integrity, professionalism, deep expertise, and unwavering commitment to his clients are truly outstanding.",
+            "Above all, he is someone I trust implicitly. His advice is consistently sound, his service impeccable, and his dedication exemplary. I could not recommend him more highly!"
+          ],
+          "initials": "NR",
+          "image": {
+            "src": "/testimo/test4.jpeg",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+            "alt": "Dr. Nandita Basu Roy — Retired Educator",
+            "objectPosition": "50% 35%"
+          }
+        },
+        {
+          "id": "client-sarika-jain",
+          "name": "Ms. Sarika Jain",
+          "role": "Entrepreneur",
+          "tenure": "Investor for 20+ Years",
+          "quote": "“Your guidance has transformed the way I think about money and life, enabling me to become more disciplined, self-reliant, and financially independent.”",
+          "paragraphs": [
+            "I am truly grateful for the wisdom and guidance you have imparted over the years. You have taught me that financial independence is not merely about building wealth, but about cultivating the discipline to make informed decisions, the foresight to plan ahead, and the confidence to take charge of one’s financial future.",
+            "Your guidance has transformed the way I think about money and life, enabling me to become more disciplined, self-reliant, and financially independent. Thank you for empowering me with lessons that go far beyond finances and will stay with me for a lifetime."
+          ],
+          "initials": "SJ",
+          "image": {
+            "src": "/testimo/test1.jpeg",
+            "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (1).webp",
+            "alt": "Ms. Sarika Jain — Entrepreneur",
+            "objectPosition": "50% 35%"
+          }
+        },
+        {
+          "id": "client-alok-basu-roy",
+          "name": "Dr. Alok Basu Roy",
+          "role": "Doctor",
+          "tenure": "15 Years Investing",
+          "title": "A Testimonial of Trust, Commitment and Excellence",
+          "quote": "“At 69, I enjoy a comfortable and financially secure life, and I owe a great deal of this to his exceptional guidance, foresight and unwavering commitment to my financial well-being.”",
+          "paragraphs": [
+            "For the past 15 years, I have had the privilege of being associated with Mr. Vimal Verma and I can say with complete confidence that it has been one of the most rewarding relationships of my financial life.",
+            "At 69, I enjoy a comfortable and financially secure life, and I owe a great deal of this to his exceptional guidance, foresight and unwavering commitment to my financial well-being.",
+            "What sets him apart is not merely his professional expertise or investment acumen, but the personal attention, integrity, patience and genuine sense of responsibility with which he manages my financial affairs. Over the years, he has earned my complete trust and confidence, giving me something invaluable — peace of mind.",
+            "Managing wealth is not just about generating returns; it is about securing one’s future and ensuring financial independence and dignity. He has helped me achieve precisely that. I am deeply grateful for his dedication and professionalism and would wholeheartedly recommend him to anyone looking for a trustworthy, knowledgeable and dependable wealth management professional. My 15-year association with him has been a journey of trust, confidence and financial well-being."
+          ],
+          "initials": "AB"
         }
       ]
     },
-    "imageTestimonials": {
-      "heading": "Stories & Moments in Pictures",
-      "subtitle": "Visual testimonials from corporate workshops, keynote stages, advisory dialogues, and readers across India. Click any card to view full-size.",
-      "items": [
-        {
-          "src": "/images/Vimal Sir.webp",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
-          "alt": "Corporate seminar led by Vimal Rai Verma",
-          "tag": "Corporate Seminar",
-          "name": "Rajeshwar Nair",
-          "role": "Head of People & Culture, NCR Enterprise Group",
-          "caption": "“Our employees left his financial wellness session with genuine clarity on saving, discipline, and long-term peace of mind.”",
-          "objectPosition": "50% 15%"
-        },
-        {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914.webp",
-          "fallbackSrc": "/images/Vimal Sir.webp",
-          "alt": "Executive boardroom financial wellness roundtable",
-          "tag": "Leadership Roundtable",
-          "name": "Vikramaditya Mehta",
-          "role": "Managing Director, New Delhi",
-          "caption": "“Educate first and respect the listener’s intelligence—his talks feel like timeless counsel from a trusted mentor.”",
-          "objectPosition": "50% 25%"
-        },
-        {
-          "src": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (2).webp",
-          "fallbackSrc": "/Gemini/Gemini_Generated_Image_e546263e15f85d57 (3).webp",
-          "alt": "365+1 Gems book and daily reflection notes",
-          "tag": "Book Reader",
-          "name": "Ananya Deshmukh",
-          "role": "Founder & Reader, Mumbai",
-          "caption": "“One page each morning from 365+1 Gems offers a calm, practical reflection you can apply that very day.”"
-        },
-        {
-          "src": "/Gemini/Gemini_Generated_Image_1171d95bd814c914 (2).webp",
-          "fallbackSrc": "/images/Vimal Sir.webp",
-          "alt": "Keynote stage address by Vimal Rai Verma",
-          "tag": "Keynote Forum",
-          "name": "Siddharth Kulkarni",
-          "role": "Vice President — Operations, Pune",
-          "caption": "“We gifted 365+1 Gems to our entire leadership team after his keynote—every page sparks thoughtful action.”",
-          "objectPosition": "50% 15%"
-        }
-      ]
+    "testimonialsPage": {
+      "eyebrow": "15 to 24+ Years of Client Relationships",
+      "heading": "Client Testimonials & Words of Trust",
+      "subtitle": "Real reflections from individuals, doctors, educators, business founders, and corporate leaders whose families have walked alongside Vimal Rai Verma across market cycles.",
+      "stats": [
+        { "value": "24+ Years", "label": "Longest Featured Investor Journey" },
+        { "value": "15–22 Yrs", "label": "Multi-Decade Family Associations" },
+        { "value": "Zero Hype", "label": "Education-First, Honest Counsel" },
+        { "value": "Peace of Mind", "label": "Dignity & Financial Independence" }
+      ],
+      "ctaHeading": "Start a Thoughtful Financial Conversation",
+      "ctaSubtitle": "Whether you are seeking independent advisory guidance for your family or a keynote financial wellness session for your organization, Vimal’s office responds within one business day.",
+      "ctaLabel": "Connect With Vimal’s Office"
     }
   },
   "about": {

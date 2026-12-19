@@ -57,21 +57,22 @@ export interface SocialGem {
   href: string;
 }
 
-export interface ImageTestimonialItem {
-  src: string;
-  fallbackSrc: string;
-  alt: string;
-  tag: string;
-  name: string;
-  role: string;
-  caption: string;
-  objectPosition?: string;
-}
-
 export interface TestimonialItem {
   name: string;
   role: string;
   quote: string;
+}
+
+export interface ClientTestimonialItem {
+  id: string;
+  name: string;
+  role: string;
+  tenure: string;
+  title?: string;
+  quote: string;
+  paragraphs: string[];
+  initials: string;
+  image?: ImageAsset;
 }
 
 export interface GuidingPrinciple {
@@ -181,12 +182,17 @@ export interface SiteContent {
     testimonials: {
       heading: string;
       subtitle: string;
-      items: TestimonialItem[];
+      ctaLabel: string;
+      items: ClientTestimonialItem[];
     };
-    imageTestimonials: {
+    testimonialsPage: {
+      eyebrow: string;
       heading: string;
       subtitle: string;
-      items: ImageTestimonialItem[];
+      stats: MilestoneStat[];
+      ctaHeading: string;
+      ctaSubtitle: string;
+      ctaLabel: string;
     };
   };
   about: {

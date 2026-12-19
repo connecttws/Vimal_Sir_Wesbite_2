@@ -5,8 +5,7 @@ import MilestonesGallerySection from "@/components/home/MilestonesGallerySection
 import PhilosophyQuoteSection from "@/components/home/PhilosophyQuoteSection";
 import CorePillarsSection from "@/components/home/CorePillarsSection";
 import VideoSocialSection from "@/components/home/VideoSocialSection";
-import TestimonialsSection from "@/components/home/TestimonialsSection";
-import ImageTestimonialsSection from "@/components/home/ImageTestimonialsSection";
+import ClientTestimonialsSection from "@/components/home/ClientTestimonialsSection";
 
 export default function HomePage() {
   const { home, site } = siteContent;
@@ -52,16 +51,12 @@ export default function HomePage() {
         socials={site.socials}
       />
 
-      <TestimonialsSection
+      <ClientTestimonialsSection
         heading={home.testimonials.heading}
         subtitle={home.testimonials.subtitle}
+        ctaLabel={home.testimonials.ctaLabel}
+        ctaHref="/testimonials"
         items={home.testimonials.items}
-      />
-
-      <ImageTestimonialsSection
-        heading={home.imageTestimonials.heading}
-        subtitle={home.imageTestimonials.subtitle}
-        items={home.imageTestimonials.items}
       />
     </section>
   );
